@@ -12,8 +12,11 @@ Currently specializing in JavaScript, React, and TypeScript while expanding into
   <img src="https://skillicons.dev/icons?i=javascript" width="40" />
   <img src="https://skillicons.dev/icons?i=typescript" width="40" />
   <img src="https://skillicons.dev/icons?i=react" width="40" />
+  <img src="https://skillicons.dev/icons?i=tailwind" width="40" />
   <img src="https://skillicons.dev/icons?i=nodejs" width="40" />
   <img src="https://skillicons.dev/icons?i=express" width="40" />
+  <img src="https://skillicons.dev/icons?i=mysql" width="40" />
+  <img src="https://skillicons.dev/icons?i=prisma" width="40" />
   <img src="https://skillicons.dev/icons?i=mongodb" width="40" />
 </p>
 
